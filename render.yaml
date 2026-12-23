@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: sportora-demo
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: SPORTORA_ADMIN_TOKEN
+        generateValue: true
+      - key: SPORTORA_PUBLIC_DEMO
+        value: "1"
+      - key: HOST
+        value: "0.0.0.0"
+      - key: PORT
+        value: "10000"
